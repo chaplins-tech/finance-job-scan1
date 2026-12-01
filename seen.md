@@ -1,6 +1,10 @@
 # Seen items log — daily-finance-job-scan
 # One URL per line. Keep ~300 most recent.
 
+## 2026-12-01 (second run)
+(no new senior finance openings -- re-confirmed same standing postings as morning run. One new funding item: Visium SA (Lausanne), AI for pharma/life-sciences/specialty-chemicals, $9M first institutional round co-led by Columbus Venture Partners and Concentric, published 1 Dec 2026 -- strong healthtech-adjacent "worth watching" lead, 8-year bootstrapped company taking its first outside capital. Direct fetch of startupticker.ch full feed 23 Nov-1 Dec and jobup.ch "directeur financier" search confirmed everything else already logged/excluded (emonitor/W&W, Vyssuals/Chaos, Inventsys/Arnia, MYNE Homes/beyoul, SCRYPT, Footbao, AYUN, Larmor mmWave, nextesy, Synature, MicThera, EIC cohort, Bcomp/Romania, Surelio, coprod, PolaSight). Sommet Education/Glion current listing is titled "Director of Finance," not CFO -- treated as same role logged 2026-11-24, not new.)
+https://www.startupticker.ch/en/news/visium-raises-9-million-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals
+
 ## 2026-12-01
 https://www.fiercebiotech.com/biotech/addex-spinout-neurosterix-raises-105m-series-b-fund-phase-2-schizophrenia-trial
 https://www.ropesgray.com/en/news-and-events/news/2026/11/ropes-gray-represents-rtw-investments-in-neurosterix-series-b-financing
