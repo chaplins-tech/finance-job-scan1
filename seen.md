@@ -253,3 +253,8 @@ https://www.jobup.ch/en/jobs/detail/c713389f-0de8-40f7-b1db-eb5097283f8d/
 
 ## 2026-11-26 (second run)
 (no new items — quiet run. Re-checked startupticker.ch full feed through 26 Nov, jobup.ch Suisse Romande finance board, Michael Page Switzerland CFO/Finance Director category, PageExecutive, and major executive search firms directly; everything surfacing was already logged/excluded in the morning's 2026-11-26 digest. Two new-to-us items were checked and excluded for freshness/seniority: Michael Page "Finance Director - Finance Business Partner" Zurich/London jn-112026-7146093 (10 days old, asset management, outside Romandie/healthtech priority), and Michael Page "Directeur financier" Lausanne-region jn-052026-7026984 (Finance Manager specialisation, below Head-of bar).)
+
+## 2026-12-02
+https://www.jobup.ch/en/jobs/detail/a51e700e-db5f-4d18-88c4-0a16ff3d5b27
+https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
+https://www.startupticker.ch/en/news/one-therapeutics-receives-chf-150-000-to-advance-a-new-cancer-immunotherapy
