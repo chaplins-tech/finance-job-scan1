@@ -258,3 +258,8 @@ https://www.jobup.ch/en/jobs/detail/c713389f-0de8-40f7-b1db-eb5097283f8d/
 https://www.jobup.ch/en/jobs/detail/a51e700e-db5f-4d18-88c4-0a16ff3d5b27
 https://www.startupticker.ch/en/news/uhcs-secures-a-substantial-investment
 https://www.startupticker.ch/en/news/one-therapeutics-receives-chf-150-000-to-advance-a-new-cancer-immunotherapy
+
+## 2026-12-03
+(no new senior finance openings -- quiet run for jobs. Re-confirmed same standing postings as prior runs (Michael Page/PageExecutive jn-112026-7146093 Zurich, jn-092026-7106408 Geneva, jn-052026-7014706 Geneva, jn-072026-7062316 Vaud; Head of Finance ENG/FR Geneva jn-112026-7149834; FINDERS SA Geneva; Fed Group Yverdon/Bienne; Service Social International Geneva; Eckes-Granini Henniez CFO). Two checked-but-unconfirmed leads, not logged: Oviva "Head of Finance, Switzerland" (digital health, remote) -- location/date could not be confirmed (conflicting Switzerland-remote/Berlin-hybrid/Zurich mirrors); and a Visium "Chief Financial Officer" posting on Workable -- mirrors show Zurich on-site, posted ~18 March 2026 (predates Visium's 1 Dec funding round), one mirror mislabeled Sarajevo -- reads as stale/wrong-office, not a fresh Lausanne opening. aijobs.app, apply.workable.com/jobs.workable.com, visium.ai, and oviva.recruitee.com all failed DNS resolution this session (network allowlist), blocking direct confirmation. Two new funding items logged below.)
+https://www.startupticker.ch/en/news/berlin-heals-secures-38m-to-advance-microcurrent-therapy-for-heart-failure
+https://www.startupticker.ch/en/news/eh-energy-powers-ahead-with-smart-society-capital
