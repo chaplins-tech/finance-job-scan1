@@ -1,6 +1,9 @@
 # Seen items log — daily-finance-job-scan
 # One URL per line. Keep ~300 most recent.
 
+## 2026-12-04 (second run)
+(no new items -- second run same day. Re-checked jobup.ch Suisse Romande finance board, Michael Page/PageExecutive Switzerland finance listings, and startupticker.ch full feed through 04.12.2026; everything already logged/excluded this morning. Targeted search for CFO appointment news at AC Immune, Sophia Genetics, ADC Therapeutics, Onward Therapeutics turned up nothing new. Reviewed and excluded: FIT Digital Grants CHF20k x4 to Vaud startups (NativeAI, NeverTwice, Pilae, Querano) and GENILEM pitch-contest prize money CHF52,500 (Geneva) -- both too small/awards not financing rounds.)
+
 ## 2026-12-04
 (no new senior finance openings -- re-confirmed same standing postings already logged (Michael Page/PageExecutive jn-112026-7146093 Zurich, jn-052026-7014706 Geneva, jn-092026-7106408 Geneva, jn-072026-7062316 Vaud, jn-112026-7149834 Geneva; jobup.ch Suisse Romande board: SSI Geneva, Fed Group Yverdon, FINDERS SA Geneva, Michael Page outsourced-CFO Geneva; Qualibroker Vésenaz/Lausanne transformation role, below Head-of bar). Direct WebFetch of jobup.ch, startupticker.ch, bioalps.org, michaelpage.ch, pageexecutive.com all worked normally this run (no DNS blocking) -- only ch.linkedin.com failed to resolve (network allowlist). One new funding item logged below (MindMaze). Reviewed and excluded: Bottneuro/Miamind Helsana insurance-reimbursement news (not a funding event, HQ not confirmed in Romandie), "Cash and recognition for Swiss startups" roundup (awards not funding, Solothurn/Zurich-focused), Planted CHF20M EIB loan (already excluded 2026-12-03).)
 https://bioalps.org/mindmaze-secures-up-to-chf-4-million-to-expand-access-to-its-neurorehabilitation-platform/
