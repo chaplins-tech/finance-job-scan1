@@ -1,6 +1,9 @@
 # Seen items log — daily-finance-job-scan
 # One URL per line. Keep ~300 most recent.
 
+## 2026-12-04 (third run)
+(Concurrent duplicate run -- found the same "nothing new" result as the second run above, independently. One additional lead checked and excluded: Brodard Executive Search (Lausanne boutique) "Corporate Finance Director" for an unnamed international private company, reporting to the Group CFO -- below this digest's seniority bar (reports to CFO, not a CFO/Head of Finance role itself). No separate digest file produced to avoid duplicating the second run's file.)
+
 ## 2026-12-04 (second run)
 (no new items -- second run same day. Re-checked jobup.ch Suisse Romande finance board, Michael Page/PageExecutive Switzerland finance listings, and startupticker.ch full feed through 04.12.2026; everything already logged/excluded this morning. Targeted search for CFO appointment news at AC Immune, Sophia Genetics, ADC Therapeutics, Onward Therapeutics turned up nothing new. Reviewed and excluded: FIT Digital Grants CHF20k x4 to Vaud startups (NativeAI, NeverTwice, Pilae, Querano) and GENILEM pitch-contest prize money CHF52,500 (Geneva) -- both too small/awards not financing rounds.)
 
