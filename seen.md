@@ -1,6 +1,10 @@
 # Seen items log — daily-finance-job-scan
 # One URL per line. Keep ~300 most recent.
 
+## 2026-12-08
+(no new senior finance openings -- quiet run. Re-confirmed same standing postings (Michael Page/PageExecutive jn-112026-7146093 Zurich, jn-092026-7106408/jn-052026-7014706/jn-112026-7149834 Geneva, jn-072026-7062316 Vaud, jn-112026-7156237 Zurich; jobup.ch Suisse Romande CFO board 64 listings -- Qualibroker, Service Social International, Michael Page outsourced-CFO Geneva, Fed Group Delemont/Bienne all sub-threshold). Checked Odgers Berndtson/Egon Zehnder/Spencer Stuart/Amrop/Boyden (no indexed Romande mandates) and Sophia Genetics/AC Immune/ADC Therapeutics/Debiopharm (no finance vacancy; Sophia Genetics CFO seat filled since late 2024, 2026 news is CEO transition only). startupticker.ch feed 05-07 Dec reviewed: Xsensio $38M ARPA-H/MIT biosensor project (Lausanne healthtech, logged below as funding/hiring signal) is new; LOXO (Fribourg, autonomous driving), FiberSense (Basel medtech), Amarastesia (Jura, CHF20k prize) reviewed and excluded for region/sector/size.)
+https://www.startupticker.ch/en/news/xsensio-embarks-on-38-million-mit-project
+
 ## 2026-12-04 (third run)
 (Concurrent duplicate run -- found the same "nothing new" result as the second run above, independently. One additional lead checked and excluded: Brodard Executive Search (Lausanne boutique) "Corporate Finance Director" for an unnamed international private company, reporting to the Group CFO -- below this digest's seniority bar (reports to CFO, not a CFO/Head of Finance role itself). No separate digest file produced to avoid duplicating the second run's file.)
 
